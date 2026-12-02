@@ -1,0 +1,18 @@
+{
+  "name": "quart",
+  "version": "1.0.0",
+  "title": "مكتبة quart للغة APL",
+  "description": "فلاسك غير المتزامن. كلمات عربية للغة APL تلف حزمة quart.",
+  "entry": "quart_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "quart"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "quart"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-quart"
+}
